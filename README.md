@@ -6,17 +6,21 @@
 
 ## 公開ページ (GitHub Pages)
 
-- **作品ポータル:** <https://katzkawai.github.io/kklab-p5js-tutorials/>
+- **作品ポータル:** <https://katzkawai.org/kklab-p5js-tutorials/>
+  (フォールバック: <https://katzkawai.github.io/kklab-p5js-tutorials/>)
 
 ### 各ゲーム
 
 | 章 | ゲーム | 公開URL | 操作 |
 |---|---|---|---|
-| 第14章 | Pong | <https://katzkawai.github.io/kklab-p5js-tutorials/14-pong/> | `W/S` と `↑/↓` |
-| 第15章 | Snake | <https://katzkawai.github.io/kklab-p5js-tutorials/15-snake/> | `↑↓←→` |
-| 第16章 | Breakout | <https://katzkawai.github.io/kklab-p5js-tutorials/16-breakout/> | `←→` |
-| 第17章 | Space Shooter | <https://katzkawai.github.io/kklab-p5js-tutorials/17-shooter/> | `←→` と `SPACE` |
-| 第18章 | Falling Puzzle | <https://katzkawai.github.io/kklab-p5js-tutorials/18-puzzle/> | `←↓→` `↑`(回転) `SPACE`(ハードドロップ) |
+| 第14章 | Pong | <https://katzkawai.org/kklab-p5js-tutorials/14-pong/> | `W/S` と `↑/↓` |
+| 第15章 | Snake | <https://katzkawai.org/kklab-p5js-tutorials/15-snake/> | `↑↓←→` |
+| 第16章 | Breakout | <https://katzkawai.org/kklab-p5js-tutorials/16-breakout/> | `←→` |
+| 第17章 | Space Shooter | <https://katzkawai.org/kklab-p5js-tutorials/17-shooter/> | `←→` と `SPACE` |
+| 第18章 | Falling Puzzle | <https://katzkawai.org/kklab-p5js-tutorials/18-puzzle/> | `←↓→` `↑`(回転) `SPACE`(ハードドロップ) |
+
+各ゲームは <https://katzkawai.github.io/kklab-p5js-tutorials/{14-pong,15-snake,16-breakout,17-shooter,18-puzzle}/>
+からもアクセス可能です。ヘッドレスChromeで動作確認済み (2026-05-17)。
 
 ## ローカルで動かす
 
